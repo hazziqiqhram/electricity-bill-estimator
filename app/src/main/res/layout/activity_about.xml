@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About WattWise"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <ImageView
+            android:id="@+id/imageViewStudent"
+            android:layout_width="150dp"
+            android:layout_height="195dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"
+            android:contentDescription="Student photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/student_photo" />
+
+        <TextView
+            android:id="@+id/textViewStudentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name: Muhammad Hazziq Iqhram Bin Mohd Safari"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textViewStudentId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2023310439"
+            android:textSize="17sp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textViewCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Course: ICT602 Mobile Technology and Development"
+            android:textSize="17sp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textViewCopyright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Muhammad Hazziq Iqhram Bin Mohd Safari"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Description"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WattWise is an Android application that estimates monthly electricity bills based on electricity usage and rebate percentage. The application calculates charges using progressive electricity rate blocks and stores bill records in a local SQLite database."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How to Use the Application"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Select the billing month.&#10;&#10;2. Enter electricity usage between 1 and 1000 kWh.&#10;&#10;3. Select a rebate percentage between 0% and 5%.&#10;&#10;4. Press Calculate Bill to view the total charge and final cost.&#10;&#10;5. Press Save Bill to store the bill in the local database.&#10;&#10;6. Press View Saved Bills to view previous records.&#10;&#10;7. Tap a saved bill to view, edit, or delete the record."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GitHub Repository"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textViewGithub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="https://github.com/hazziqiqhram/electricity-bill-estimator"
+            android:textSize="16sp"
+            android:textColor="#1565C0"
+            android:autoLink="web"
+            android:linksClickable="true"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
